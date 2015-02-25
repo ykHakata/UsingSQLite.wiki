@@ -17,7 +17,7 @@ Welcome to the UsingSQLite wiki!
 
 # 目次 vii
 
-    序文                                              xv
+## [序文](Preface)
 
     1. SQLite とは何か？                              1
        サーバーを必要としない自己完結型である         2
