@@ -21,7 +21,7 @@ Welcome to the UsingSQLite wiki!
 
 ### [１章 SQLite とは何か？](WhatIsSQLite)
 
-    1.1 [サーバーを必要としない自己完結型である](WhatIsSQLite)
+    1.1 サーバーを必要としない自己完結型である
     1.2 ファイルをひとつしか必要としない
     1.3 設定不要で開始できる
     1.4 デバイスに埋め込む事も可能
